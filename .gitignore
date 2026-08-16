@@ -1,0 +1,53 @@
+# ── Environment ───────────────────────────────────────────────
+.env
+.env.local
+.env.production
+
+# ── Python ────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+env/
+
+# ── Storage (runtime data — never commit) ────────────────────
+storage/transcripts/
+storage/cleaned/
+storage/chunks/
+storage/embeddings/
+storage/bm25_index/
+storage/qdrant_data/
+storage/redis_data/
+
+# ── Model cache (downloaded at runtime) ──────────────────────
+.cache/
+models/
+*.pkl
+*.bin
+*.safetensors
+
+# ── IDE ───────────────────────────────────────────────────────
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# ── OS ────────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ── Testing ───────────────────────────────────────────────────
+.pytest_cache/
+.coverage
+htmlcov/
+
+# ── Logs ──────────────────────────────────────────────────────
+*.log
+logs/
